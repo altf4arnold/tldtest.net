@@ -56,6 +56,7 @@ def webrequest(tld, stack):
         measurement = data['measurements'][0]
     else:
         measurement = None
+        print(reponse.status_code)
     dbwriter(tld, stack, measurement)
 
 
